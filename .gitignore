@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+Thread_backend/Thread_backend/target/
+Thread_backend/target/
+Thread_frontend/frontend/build/
+Thread_frontend/frontend/node_modules/
+
+# Logs
+*.log
+Thread_backend/Thread_backend/application.log
+
+# Helper/Migration files (temporary)
+upload_*.py
+cloudinary_urls.json
+PLAN.md
+Deploy.md
+PHASE*.md
+CLOUDINARY*.md
+fix-*.sh
+fix-*.py
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# OS
+Thumbs.db
